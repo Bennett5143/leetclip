@@ -1,0 +1,14 @@
+name: OpenCodeReview
+
+on:
+  issue_comment:
+    types: [created]
+
+jobs:
+  review:
+    uses: Bennett5143/workflows/.github/workflows/reusable-open-code-review.yml@7c61766d316823b09f39c8d03272b3513b92f05a
+    permissions:
+      contents: read
+      pull-requests: write
+    secrets:
+      OPENCODE_GO_API_KEY: ${{ secrets.OPENCODE_GO_API_KEY }}

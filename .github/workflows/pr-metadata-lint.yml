@@ -1,0 +1,12 @@
+name: PR metadata lint
+
+on:
+  pull_request:
+    branches: [main]
+    types: [opened, synchronize, reopened, edited]
+
+permissions: {}
+
+jobs:
+  lint:
+    uses: Bennett5143/workflows/.github/workflows/reusable-pr-metadata-lint.yml@7c61766d316823b09f39c8d03272b3513b92f05a
