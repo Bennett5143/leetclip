@@ -6,7 +6,7 @@ on:
 
 jobs:
   review:
-    uses: Bennett5143/workflows/.github/workflows/reusable-open-code-review.yml@e4355605932df3a7b4c4111f300ceea91382bc94
+    uses: Bennett5143/workflows/.github/workflows/reusable-open-code-review.yml@7c61766d316823b09f39c8d03272b3513b92f05a
     permissions:
       contents: read
       pull-requests: write
